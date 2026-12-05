@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jogo da Memória</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="container">
+    <h1>Jogo da Memória</h1>
+
+    <section class="placar" aria-label="Placar do jogo">
+      <p>Jogadas: <span id="jogadas">0</span></p>
+      <p>Tempo: <span id="tempo">00:00</span></p>
+      <button id="reiniciar" type="button">Reiniciar</button>
+    </section>
+
+    <p id="mensagem" aria-live="polite">Escolha duas cartas para começar.</p>
+    <section id="tabuleiro" class="tabuleiro" aria-label="Cartas do jogo"></section>
+  </main>
+</body>
+</html>
