@@ -21,6 +21,7 @@ let segundos = 0;
 let relogio = null;
 let atraso = null;
 
+
 function embaralhar(cartas) {
   for (let i = cartas.length - 1; i > 0; i--) {
     const aleatorio = Math.floor(Math.random() * (i + 1));
